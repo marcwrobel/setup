@@ -2,6 +2,15 @@
 - name: "Set up a local Debian environment"
   hosts: localhost
   connection: local
+  pre_tasks:
+    - name: "Verify supported Debian release"
+      ansible.builtin.assert:
+        that:
+          - ansible_facts['distribution'] == "Debian"
+          - ansible_facts['distribution_major_version'] == "13"
+          - ansible_facts['distribution_release'] == "trixie"
+        fail_msg: "This playbook supports Debian 13 (trixie) only."
+      tags: ["always"]
   roles:
     - { role: "bootstrap", tags: ["bootstrap"] }
     - { role: "banner", tags: ["banner"] }

@@ -1,4 +1,4 @@
-A local-only Ansible playbook for setting up current user's environment on a Debian-based system.
+A local-only Ansible playbook for setting up the current user's environment on Debian 13 (trixie).
 
 ## Getting Started
 
