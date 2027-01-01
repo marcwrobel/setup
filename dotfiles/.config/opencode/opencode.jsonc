@@ -1,5 +1,19 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "share": "disabled", // prevents /share from uploading conversations to opencode.ai
-  "update": "disable" // updated through mise
+  "update": "disable", // updated through mise
+  "permissions": [
+    { "action": "read", "resource": "*.env", "effect": "deny" },
+    { "action": "read", "resource": "*.env.*", "effect": "deny" },
+    { "action": "read", "resource": "*.env-*", "effect": "deny" },
+    { "action": "read", "resource": "*.env.example", "effect": "allow" },
+    { "action": "read", "resource": "~/.ssh/*", "effect": "deny" },
+    { "action": "read", "resource": "~/.aws/credentials", "effect": "deny" },
+    {
+      "action": "read",
+      "resource": "~/.config/gcloud/application_default_credentials.json",
+      "effect": "deny"
+    },
+    { "action": "external_directory", "resource": "*", "effect": "ask" }
+  ]
 }
