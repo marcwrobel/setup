@@ -14,6 +14,13 @@
       "resource": "~/.config/gcloud/application_default_credentials.json",
       "effect": "deny"
     },
-    { "action": "external_directory", "resource": "*", "effect": "ask" }
+    { "action": "external_directory", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "git push *", "effect": "ask" },
+    { "action": "shell", "resource": "gh * delete *", "effect": "ask" },
+    { "action": "shell", "resource": "gh * close *", "effect": "ask" },
+    { "action": "shell", "resource": "gh * cancel *", "effect": "ask" },
+    { "action": "shell", "resource": "gh * disable *", "effect": "ask" },
+    { "action": "shell", "resource": "gh * archive *", "effect": "ask" },
+    { "action": "shell", "resource": "gh api *", "effect": "ask" }
   ]
 }
