@@ -133,7 +133,7 @@
       tags: ["user"]
       vars:
         user__shell: "/bin/bash"
-        user__groups: "sudo,docker"
+        user__groups: "sudo,docker,kvm"
         user__dotfiles_dir: "{{ playbook_dir }}/dotfiles"
         user__dotfiles_deprecated: []
         user__permissions:

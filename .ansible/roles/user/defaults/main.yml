@@ -3,7 +3,7 @@
 # user__shell: "/bin/bash"
 
 # User's additional groups
-# user__groups: "sudo,docker"
+# user__groups: "sudo,docker,kvm"
 
 # Path to the dotfiles directory.
 # user__dotfiles_dir: "{{ playbook_dir }}/dotfiles"
