@@ -3,3 +3,33 @@
 *.iws
 *.iml
 /out/
+
+# Local secrets and credentials. Use `git add -f` only when these are
+# intentionally part of a repository (for example, harmless test fixtures).
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+**/.m2/settings.xml
+**/.m2/settings-security.xml
+**/.psql_history*
+**/.netrc
+**/.npmrc
+**/.pypirc
+**/.aws/credentials
+**/.docker/config.json
+**/.kube/config
+**/application_default_credentials.json
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.jks
+*.keystore
